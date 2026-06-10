@@ -1,0 +1,82 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE Configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Sensitive Configuration Files
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.sample
+.env.template
+
+# API Keys and Secrets
+*.secret
+*.key
+secrets/
+credentials/
+
+# Configuration Directories
+config/
+conf/
+settings/
+
+# Logs
+*.log
+logs/
+
+# Screenshots and Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+*.webp
+screenshots/
+images/
+
+# Development Documents
+*.docx
+*.doc
+*.pdf
+*.md
+!README.md
+!requirements.txt
+
+# AWS Configuration
+.aws/
+credentials
+config
+
+# Deployment Scripts
+deploy.ps1
+deploy.sh
+
+# Local Server
+local_server.py
+test_lambda.py
+
+# OS Files
+*.exe
+*.dll
+*.so
+*.dylib

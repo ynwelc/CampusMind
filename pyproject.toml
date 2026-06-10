@@ -1,0 +1,25 @@
+[project]
+name = "campus-qa-helper"
+version = "1.0.0"
+description = "AI 校园课程答疑助手 - 基于 AWS 无服务器架构与 DeepSeek 的智能答疑系统"
+authors = ["廖成 <liaocheng@example.com>"]
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = [
+    "requests>=2.31",
+    "boto3>=1.34",
+    "flask>=2.3",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "requests>=2.31",
+    "boto3>=1.34",
+    "flask>=2.3",
+]
+
+[project.scripts]
+start-server = "python lambda/local_server.py"
+test = "python lambda/test_lambda.py"
