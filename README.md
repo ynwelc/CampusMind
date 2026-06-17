@@ -24,6 +24,14 @@
 - 实现**问题输入 → AI 精准答疑 → DynamoDB 持久化 → 历史查询**的完整业务闭环
 - **无服务器架构**提供弹性伸缩能力，按需付费，成本可控
 
+## 🎬 系统演示
+
+点击下方图片观看项目完整演示视频 🎥
+
+[![AI 校园课程智能答疑助手 - 系统技术架构图](picture/campusmind.png)](https://www.bilibili.com/video/BV1neLR6YEGB/?spm_id_from=333.1387.homepage.video_card.click&vd_source=f847f65bec824f138775e762663c7b9d)
+
+> 💡 **点击上方图片**，观看项目完整演示视频，了解系统功能与技术架构的详细展示
+
 ---
 
 ## ✨ 核心功能与亮点
@@ -60,8 +68,6 @@
 **4. 本地开发环境**
 - **Flask 模拟 Lambda**：`local_server.py` 将 Lambda 事件结构转换为 Flask 请求，支持热更新调试
 - **环境变量检测**：启动时自动检查必要配置是否存在
-
----
 
 ## 🛠️ 全栈技术栈总览
 
